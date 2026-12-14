@@ -1,0 +1,110 @@
+# UK Planning Applications
+
+> Public UK planning-application datasets, published as static Parquet files.
+
+These files are snapshots of public council planning registers. Follow each dataset's
+source link for current official records.
+Fields may be null where a council omits data or detail-page enrichment is unavailable.
+
+## Discovery files
+
+- [Dataset manifest](https://planistan.github.io/datasets.json): JSON object keyed by borough; includes title, source, Parquet path, maturity, quality caveats, and completion metadata.
+- [Operations snapshot](https://planistan.github.io/ops.json): JSON snapshot of pipeline freshness and completion; operational fields may change.
+
+## Planning datasets
+
+- [barnet](https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/barnet/parsed/unified.parquet): Barnet Planning Applications; source: London Borough of Barnet (planning portal). Caveat: Idox capture is stable, but some applicant fields are placeholder source values and are intentionally normalized away.
+- [bexley](https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/bexley/parsed/unified.parquet): Bexley Planning Applications; source: London Borough of Bexley (planning portal).
+- [brent](https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/brent/parsed/unified.parquet): Brent Planning Applications; source: London Borough of Brent (planning portal).
+- [bromley](https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/bromley/parsed/unified.parquet): Bromley Planning Applications; source: London Borough of Bromley (Arcus). Caveat: Arcus capture is live, but this borough is still marked experimental while coverage and enrich behavior are validated over broader runs.
+- [city_of_london](https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/city_of_london/parsed/unified.parquet): City of London Planning Applications; source: City of London Corporation (planning portal).
+- [croydon](https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/croydon/parsed/unified.parquet): Croydon Planning Applications; source: London Borough of Croydon (planning portal). Caveat: Idox capture is stable, but some applicant fields are placeholder source values and are intentionally normalized away.
+- [ealing](https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/ealing/parsed/unified.parquet): Ealing Planning Applications; source: London Borough of Ealing (planning portal). Caveat: Idox capture is stable, but some applicant fields are placeholder source values and are intentionally normalized away.
+- [enfield](https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/enfield/parsed/unified.parquet): Enfield Planning Applications; source: London Borough of Enfield (planning portal). Caveat: Idox capture is stable, but some applicant fields are placeholder source values and are intentionally normalized away.
+- [greenwich](https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/greenwich/parsed/unified.parquet): Greenwich Planning Applications; source: Royal Borough of Greenwich (planning portal).
+- [hammersmith_fulham](https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/hammersmith_fulham/parsed/unified.parquet): Hammersmith & Fulham Planning Applications; source: London Borough of Hammersmith & Fulham (planning portal).
+- [haringey](https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/haringey/parsed/unified.parquet): Haringey Planning Applications; source: London Borough of Haringey (Arcus). Caveat: Arcus capture is live, but this borough is still marked experimental while coverage and enrich behavior are validated over broader runs.
+- [havering](https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/havering/parsed/unified.parquet): Havering Planning Applications; source: London Borough of Havering (Ocella).
+- [hillingdon](https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/hillingdon/parsed/unified.parquet): Hillingdon Planning Applications; source: London Borough of Hillingdon (Ocella). Caveat: Capture is stable, but the source detail pages do not expose applicant names, so that gap is source-limited rather than a failed run.
+- [hounslow](https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/hounslow/parsed/unified.parquet): Hounslow Planning Applications; source: London Borough of Hounslow (NECSWS). Caveat: Capture and enrichment are stable; the remaining applicant and ward gaps are mostly source sparsity rather than connector failure.
+- [islington](https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/islington/parsed/unified.parquet): Islington Planning Applications; source: London Borough of Islington (AgileApplications). Caveat: Agile capture is stable, but current history starts in 2026 and some applicant values are source placeholders that normalize to empty.
+- [kingston](https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/kingston/parsed/unified.parquet): Kingston Planning Applications; source: Royal Borough of Kingston upon Thames (planning portal).
+- [lambeth](https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/lambeth/parsed/unified.parquet): Lambeth Planning Applications; source: London Borough of Lambeth (planning portal).
+- [lewisham](https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/lewisham/parsed/unified.parquet): Lewisham Planning Applications; source: London Borough of Lewisham (planning portal). Caveat: Idox capture is stable, but some applicant fields are placeholder source values and are intentionally normalized away.
+- [merton](https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/merton/parsed/unified.parquet): Merton Planning Applications; source: London Borough of Merton (Northgate Planning Explorer).
+- [newham](https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/newham/parsed/unified.parquet): Newham Planning Applications; source: London Borough of Newham (planning portal). Caveat: Idox capture is stable, but some applicant fields are placeholder source values and are intentionally normalized away.
+- [redbridge](https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/redbridge/parsed/unified.parquet): Redbridge Planning Applications; source: London Borough of Redbridge (AgileApplications). Caveat: Agile capture is stable, but current history starts in 2026 and applicant coverage is limited by sparse source surname fields.
+- [richmond](https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/richmond/parsed/unified.parquet): Richmond Planning Applications; source: London Borough of Richmond upon Thames (AgileApplications). Caveat: Agile capture is stable, but current history starts in 2026 and applicant coverage is limited by frequently empty source surname fields.
+- [southwark](https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/southwark/parsed/unified.parquet): Southwark Planning Applications; source: London Borough of Southwark (planning portal). Caveat: Idox capture is stable, but some applicant fields are placeholder source values and are intentionally normalized away.
+- [sutton](https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/sutton/parsed/unified.parquet): Sutton Planning Applications; source: London Borough of Sutton (planning portal). Caveat: Idox capture is stable, but some applicant fields are placeholder source values and are intentionally normalized away.
+- [tower_hamlets](https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/tower_hamlets/parsed/unified.parquet): Tower Hamlets Planning Applications; source: London Borough of Tower Hamlets (planning portal).
+- [wandsworth](https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/wandsworth/parsed/unified.parquet): Wandsworth Planning Applications; source: London Borough of Wandsworth (Northgate Planning Explorer).
+- [westminster](https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/westminster/parsed/unified.parquet): Westminster Planning Applications; source: City of Westminster (planning portal). Caveat: Idox capture is stable, but some applicant fields are placeholder source values and are intentionally normalized away.
+
+## Shared Parquet schema
+
+All council files use the same nullable column model. Inspect the embedded Parquet
+schema before querying because additive columns and physical types can evolve.
+
+- Identity/source: `source_borough`, `reference`, `source_pdf`, `source_html`, `idox_keyval`, `portal_url`, `documents_url`, `weekly_url`.
+- Application: `location`, `proposal`, `drawings`, `ward`, `our_contact`, `planning_class`, `hmo`, `garden`.
+- Parties: `applicant_name`, `applicant_name_raw`, `applicant_agent`, `applicant_agent_raw`, `agent_name`, `agent_company`.
+- Dates: `registered`, `registered_raw`, `validated`, `validated_raw`, `decided`, `decided_raw`, `week`, `date_anomaly`.
+- Status: `status` is normalized; `status_raw` preserves the source value; `detail_enrich_state` describes detail lookup coverage.
+- Address/geography: `postcode`, `outcode`, `address_kind`, `building_number`, `street_name`, `parse_confidence`, `latitude`, `longitude`, `geocode_accuracy`, `geocoded_at`.
+
+Dates are stored as Parquet date/timestamp values where available. Text, coordinates,
+and flags are nullable. Treat `reference` as council-scoped; use (`source_borough`,
+`reference`) as the cross-dataset identifier. Consult `qualityStatus` in the manifest
+before comparing completeness across councils.
+
+## Fetch and parse
+
+Fetch the manifest first. `parquet` values are absolute HTTPS URLs.
+A root-relative value still resolves against
+`https://planistan.github.io`.
+
+With default extension settings, DuckDB 1.4.4 installs and loads `httpfs` on
+the first HTTPS query. First-time installation needs access to DuckDB's extension
+repository. HTTPS queries also need access to the dataset host.
+
+```sql
+SELECT source_borough, reference, registered, status, proposal
+FROM read_parquet('https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/bexley/parsed/unified.parquet')
+LIMIT 20;
+```
+
+To count applications by council across two files:
+
+```sql
+SELECT source_borough, count(*) AS applications
+FROM read_parquet([
+  'https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/bexley/parsed/unified.parquet',
+  'https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/brent/parsed/unified.parquet'
+])
+GROUP BY source_borough
+ORDER BY source_borough;
+```
+
+For a sandbox without outbound network access, download the Parquet files on
+a network-enabled machine, copy them into the sandbox, and pass local paths to
+`read_parquet`.
+
+```sh
+curl -L --fail -o bexley.parquet https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/bexley/parsed/unified.parquet
+duckdb -c "DESCRIBE SELECT * FROM read_parquet('bexley.parquet');"
+```
+
+Clients should use HTTP cache validators when polling, set bounded timeouts, and avoid
+repeatedly downloading every council. Parquet readers include DuckDB, PyArrow, Polars,
+and pandas with a Parquet engine.
+
+## Usage and attribution
+
+The published snapshots are released under [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/).
+Retain the manifest's council source URL when redistributing extracts. Check the
+originating council for authoritative records and any source-specific terms.
+
+## Optional
+
+- [Human-facing site](https://planistan.github.io/): interactive browser UI for the same datasets.
