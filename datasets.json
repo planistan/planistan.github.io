@@ -1,0 +1,1002 @@
+{
+  "arun": {
+    "title": "Arun Planning Applications",
+    "sourceUrl": "https://www1.arun.gov.uk/aplanning/OcellaWeb/planningSearch",
+    "sourceLabel": "Arun District Council (planning portal)",
+    "parquet": "https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/arun/parsed/unified.parquet",
+    "status": "beta",
+    "qualitySummary": null,
+    "qualityStatus": {
+      "maturity": null,
+      "enrichment": null,
+      "history": "Registered dates in the parquet run from 2024 to 2026.",
+      "limitations": null,
+      "geocoding": {
+        "rows": 5164,
+        "geocoded_rows": 4737,
+        "residual_rows": 427,
+        "residual_with_postcode": 51,
+        "coverage_pct": 91.7,
+        "structural_ceiling": false,
+        "note": "51 ungeocoded rows still have postcode and may be recoverable."
+      }
+    },
+    "completionState": "no_unified",
+    "completionMessage": "Base unified parquet is missing."
+  },
+  "barnet": {
+    "title": "Barnet Planning Applications",
+    "sourceUrl": "https://publicaccess.barnet.gov.uk/online-applications/",
+    "sourceLabel": "London Borough of Barnet (planning portal)",
+    "parquet": "https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/barnet/parsed/unified.parquet",
+    "status": "prod",
+    "qualitySummary": "Idox capture is stable, but some applicant fields are placeholder source values and are intentionally normalized away.",
+    "qualityStatus": {
+      "maturity": "Production-ready Idox connector with stable historical coverage.",
+      "enrichment": "Detail enrichment is working; many missing applicant values are source placeholders rather than missed extraction.",
+      "history": "Registered dates in the parquet run from 2023 to 2026.",
+      "limitations": "Applicant values are sometimes placeholder strings like `.` on the source detail tabs.",
+      "geocoding": {
+        "rows": 17140,
+        "geocoded_rows": 10108,
+        "residual_rows": 7032,
+        "residual_with_postcode": 6230,
+        "coverage_pct": 59.0,
+        "structural_ceiling": false,
+        "note": "6230 ungeocoded rows still have postcode and may be recoverable."
+      }
+    },
+    "completionState": "stale_enriched",
+    "completionMessage": "Enriched 17140 rows (14054 carry-forward rows exceed current unified)."
+  },
+  "bexley": {
+    "title": "Bexley Planning Applications",
+    "sourceUrl": "https://pa.bexley.gov.uk/online-applications/",
+    "sourceLabel": "London Borough of Bexley (planning portal)",
+    "parquet": "https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/bexley/parsed/unified.parquet",
+    "status": "prod",
+    "qualitySummary": null,
+    "qualityStatus": {
+      "maturity": null,
+      "enrichment": null,
+      "history": "Registered dates in the parquet run from 2021 to 2026.",
+      "limitations": null,
+      "geocoding": {
+        "rows": 6708,
+        "geocoded_rows": 5027,
+        "residual_rows": 1681,
+        "residual_with_postcode": 1182,
+        "coverage_pct": 74.9,
+        "structural_ceiling": false,
+        "note": "1182 ungeocoded rows still have postcode and may be recoverable."
+      }
+    },
+    "completionState": "stale_enriched",
+    "completionMessage": "Enriched 6708 rows (3047 carry-forward rows exceed current unified)."
+  },
+  "brent": {
+    "title": "Brent Planning Applications",
+    "sourceUrl": "https://pa.brent.gov.uk/online-applications/",
+    "sourceLabel": "London Borough of Brent (planning portal)",
+    "parquet": "https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/brent/parsed/unified.parquet",
+    "status": "prod",
+    "qualitySummary": null,
+    "qualityStatus": {
+      "maturity": null,
+      "enrichment": null,
+      "history": "Registered dates in the parquet run from 1985 to 2026.",
+      "limitations": null,
+      "geocoding": {
+        "rows": 24551,
+        "geocoded_rows": 12202,
+        "residual_rows": 12349,
+        "residual_with_postcode": 9772,
+        "coverage_pct": 49.7,
+        "structural_ceiling": false,
+        "note": "9772 ungeocoded rows still have postcode and may be recoverable."
+      }
+    },
+    "completionState": "stale_enriched",
+    "completionMessage": "Enriched 24551 rows (1037 carry-forward rows exceed current unified)."
+  },
+  "bromley": {
+    "title": "Bromley Planning Applications",
+    "sourceUrl": "https://planningaccess.bromley.gov.uk/pr/s/",
+    "sourceLabel": "London Borough of Bromley (Arcus)",
+    "parquet": "https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/bromley/parsed/unified.parquet",
+    "status": "dev",
+    "qualitySummary": "Arcus capture is live, but this borough is still marked experimental while coverage and enrich behavior are validated over broader runs.",
+    "qualityStatus": {
+      "maturity": "Experimental Arcus connector with working capture but limited operational confidence so far.",
+      "enrichment": "Enrichment behavior still needs broader validation runs.",
+      "history": "Registered dates in the parquet run from 2023 to 2026.",
+      "limitations": null,
+      "geocoding": {
+        "rows": 13007,
+        "geocoded_rows": 3452,
+        "residual_rows": 9555,
+        "residual_with_postcode": 9080,
+        "coverage_pct": 26.5,
+        "structural_ceiling": false,
+        "note": "9080 ungeocoded rows still have postcode and may be recoverable."
+      }
+    },
+    "completionState": "stale_enriched",
+    "completionMessage": "Enriched 13007 rows (2962 carry-forward rows exceed current unified)."
+  },
+  "camden": {
+    "title": "Camden Planning Applications",
+    "sourceUrl": "https://opendata.camden.gov.uk/Environment/Planning-Applications/2eiu-s2cw",
+    "sourceLabel": "London Borough of Camden Open Data (OGL v3.0)",
+    "parquet": "https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/camden/parsed/unified.parquet",
+    "status": "prod",
+    "qualitySummary": "Published from Camden's official Socrata open-data feed (OGL v3.0, 2010-present) with applicant names and publisher coordinates.",
+    "qualityStatus": {
+      "maturity": "complete",
+      "enrichment": "not_needed",
+      "history": "Registered dates in the parquet run from 2010 to 2026.",
+      "limitations": "No agent name or agent company column in Camden's open-data feed.",
+      "geocoding": {
+        "rows": 83491,
+        "geocoded_rows": 83480,
+        "residual_rows": 11,
+        "residual_with_postcode": 9,
+        "coverage_pct": 100.0,
+        "structural_ceiling": false,
+        "note": "9 ungeocoded rows still have postcode and may be recoverable."
+      }
+    },
+    "completionState": "done",
+    "completionMessage": "Enriched 83491 rows."
+  },
+  "cheshire_west_and_chester": {
+    "title": "Cheshire West and Chester Planning Applications",
+    "sourceUrl": "https://pa.cheshirewestandchester.gov.uk/online-applications/",
+    "sourceLabel": "Cheshire West and Chester Council (planning portal)",
+    "parquet": "https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/cheshire_west_and_chester/parsed/unified.parquet",
+    "status": "beta",
+    "qualitySummary": null,
+    "qualityStatus": {
+      "maturity": null,
+      "enrichment": null,
+      "history": "Registered dates in the parquet run from 2025 to 2026.",
+      "limitations": null,
+      "geocoding": {
+        "rows": 1404,
+        "geocoded_rows": 0,
+        "residual_rows": 1404,
+        "residual_with_postcode": 1151,
+        "coverage_pct": 0.0,
+        "structural_ceiling": false,
+        "note": "1151 ungeocoded rows still have postcode and may be recoverable."
+      }
+    },
+    "completionState": "no_unified",
+    "completionMessage": "Base unified parquet is missing."
+  },
+  "city_of_london": {
+    "title": "City of London Planning Applications",
+    "sourceUrl": "https://www.planning2.cityoflondon.gov.uk/online-applications/",
+    "sourceLabel": "City of London Corporation (planning portal)",
+    "parquet": "https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/city_of_london/parsed/unified.parquet",
+    "status": "prod",
+    "qualitySummary": null,
+    "qualityStatus": {
+      "maturity": null,
+      "enrichment": null,
+      "history": "Registered dates in the parquet run from 2018 to 2026.",
+      "limitations": null,
+      "geocoding": {
+        "rows": 8307,
+        "geocoded_rows": 6638,
+        "residual_rows": 1669,
+        "residual_with_postcode": 1141,
+        "coverage_pct": 79.9,
+        "structural_ceiling": false,
+        "note": "1141 ungeocoded rows still have postcode and may be recoverable."
+      }
+    },
+    "completionState": "stale_enriched",
+    "completionMessage": "Enriched 8307 rows (1354 carry-forward rows exceed current unified)."
+  },
+  "croydon": {
+    "title": "Croydon Planning Applications",
+    "sourceUrl": "https://publicaccess3.croydon.gov.uk/online-applications/",
+    "sourceLabel": "London Borough of Croydon (planning portal)",
+    "parquet": "https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/croydon/parsed/unified.parquet",
+    "status": "prod",
+    "qualitySummary": "Idox capture is stable, but some applicant fields are placeholder source values and are intentionally normalized away.",
+    "qualityStatus": {
+      "maturity": "Production-ready Idox connector with stable historical coverage.",
+      "enrichment": "Detail enrichment is working; many missing applicant values are source placeholders rather than missed extraction.",
+      "history": "Registered dates in the parquet run from 2016 to 2026.",
+      "limitations": "Applicant values are sometimes placeholder strings like `- - -` on the source detail tabs.",
+      "geocoding": {
+        "rows": 29646,
+        "geocoded_rows": 23193,
+        "residual_rows": 6453,
+        "residual_with_postcode": 5815,
+        "coverage_pct": 78.2,
+        "structural_ceiling": false,
+        "note": "5815 ungeocoded rows still have postcode and may be recoverable."
+      }
+    },
+    "completionState": "stale_enriched",
+    "completionMessage": "Enriched 29646 rows (1204 carry-forward rows exceed current unified)."
+  },
+  "durham": {
+    "title": "County Durham Planning Applications",
+    "sourceUrl": "https://publicaccess.durham.gov.uk/online-applications/",
+    "sourceLabel": "Durham County Council (planning portal)",
+    "parquet": "https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/durham/parsed/unified.parquet",
+    "status": "beta",
+    "qualitySummary": null,
+    "qualityStatus": {
+      "maturity": null,
+      "enrichment": null,
+      "history": "Registered dates in the parquet run from 1992 to 2026.",
+      "limitations": null,
+      "geocoding": {
+        "rows": 9381,
+        "geocoded_rows": 8955,
+        "residual_rows": 426,
+        "residual_with_postcode": 121,
+        "coverage_pct": 95.5,
+        "structural_ceiling": false,
+        "note": "121 ungeocoded rows still have postcode and may be recoverable."
+      }
+    },
+    "completionState": "no_unified",
+    "completionMessage": "Base unified parquet is missing."
+  },
+  "ealing": {
+    "title": "Ealing Planning Applications",
+    "sourceUrl": "https://pam.ealing.gov.uk/online-applications/",
+    "sourceLabel": "London Borough of Ealing (planning portal)",
+    "parquet": "https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/ealing/parsed/unified.parquet",
+    "status": "prod",
+    "qualitySummary": "Idox capture is stable, but some applicant fields are placeholder source values and are intentionally normalized away.",
+    "qualityStatus": {
+      "maturity": "Production-ready Idox connector with stable historical coverage.",
+      "enrichment": "Detail enrichment is working; many missing applicant values are source placeholders rather than missed extraction.",
+      "history": "Registered dates in the parquet run from 2010 to 2026.",
+      "limitations": "Applicant values are sometimes placeholder strings like `-` on the source detail tabs.",
+      "geocoding": {
+        "rows": 33241,
+        "geocoded_rows": 20582,
+        "residual_rows": 12659,
+        "residual_with_postcode": 12531,
+        "coverage_pct": 61.9,
+        "structural_ceiling": false,
+        "note": "12531 ungeocoded rows still have postcode and may be recoverable."
+      }
+    },
+    "completionState": "stale_enriched",
+    "completionMessage": "Enriched 33241 rows (8058 carry-forward rows exceed current unified)."
+  },
+  "enfield": {
+    "title": "Enfield Planning Applications",
+    "sourceUrl": "https://planningandbuildingcontrol.enfield.gov.uk/online-applications/",
+    "sourceLabel": "London Borough of Enfield (planning portal)",
+    "parquet": "https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/enfield/parsed/unified.parquet",
+    "status": "prod",
+    "qualitySummary": "Idox capture is stable, but some applicant fields are placeholder source values and are intentionally normalized away.",
+    "qualityStatus": {
+      "maturity": "Production-ready Idox connector with stable historical coverage.",
+      "enrichment": "Detail enrichment is working; many missing applicant values are source placeholders rather than missed extraction.",
+      "history": "Registered dates in the parquet run from 2023 to 2026.",
+      "limitations": "Applicant values are sometimes placeholder strings like `Not Available` on the source detail tabs.",
+      "geocoding": {
+        "rows": 11875,
+        "geocoded_rows": 8080,
+        "residual_rows": 3795,
+        "residual_with_postcode": 3364,
+        "coverage_pct": 68.0,
+        "structural_ceiling": false,
+        "note": "3364 ungeocoded rows still have postcode and may be recoverable."
+      }
+    },
+    "completionState": "stale_enriched",
+    "completionMessage": "Enriched 11875 rows (8186 carry-forward rows exceed current unified)."
+  },
+  "exeter": {
+    "title": "Exeter Planning Applications",
+    "sourceUrl": "https://publicaccess.exeter.gov.uk/online-applications/",
+    "sourceLabel": "Exeter City Council (planning portal)",
+    "parquet": "https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/exeter/parsed/unified.parquet",
+    "status": "beta",
+    "qualitySummary": null,
+    "qualityStatus": {
+      "maturity": null,
+      "enrichment": null,
+      "history": "Registered dates in the parquet run from 2024 to 2026.",
+      "limitations": null,
+      "geocoding": {
+        "rows": 132,
+        "geocoded_rows": 0,
+        "residual_rows": 132,
+        "residual_with_postcode": 122,
+        "coverage_pct": 0.0,
+        "structural_ceiling": false,
+        "note": "122 ungeocoded rows still have postcode and may be recoverable."
+      }
+    },
+    "completionState": "no_unified",
+    "completionMessage": "Base unified parquet is missing."
+  },
+  "greater_cambridge": {
+    "title": "Greater Cambridge Planning Applications",
+    "sourceUrl": "https://applications.greatercambridgeplanning.org/online-applications/",
+    "sourceLabel": "Greater Cambridge Shared Planning (planning portal)",
+    "parquet": "https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/greater_cambridge/parsed/unified.parquet",
+    "status": "beta",
+    "qualitySummary": null,
+    "qualityStatus": {
+      "maturity": null,
+      "enrichment": null,
+      "history": "Registered dates in the parquet run from 2024 to 2026.",
+      "limitations": null,
+      "geocoding": {
+        "rows": 18634,
+        "geocoded_rows": 16297,
+        "residual_rows": 2337,
+        "residual_with_postcode": 306,
+        "coverage_pct": 87.5,
+        "structural_ceiling": false,
+        "note": "306 ungeocoded rows still have postcode and may be recoverable."
+      }
+    },
+    "completionState": "no_unified",
+    "completionMessage": "Base unified parquet is missing."
+  },
+  "greenwich": {
+    "title": "Greenwich Planning Applications",
+    "sourceUrl": "https://planning.royalgreenwich.gov.uk/online-applications",
+    "sourceLabel": "Royal Borough of Greenwich (planning portal)",
+    "parquet": "https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/greenwich/parsed/unified.parquet",
+    "status": "prod",
+    "qualitySummary": null,
+    "qualityStatus": {
+      "maturity": null,
+      "enrichment": null,
+      "history": "Registered dates in the parquet run from 2018 to 2026.",
+      "limitations": null,
+      "geocoding": {
+        "rows": 24803,
+        "geocoded_rows": 21738,
+        "residual_rows": 3065,
+        "residual_with_postcode": 577,
+        "coverage_pct": 87.6,
+        "structural_ceiling": false,
+        "note": "577 ungeocoded rows still have postcode and may be recoverable."
+      }
+    },
+    "completionState": "stale_enriched",
+    "completionMessage": "Enriched 24803 rows (1009 carry-forward rows exceed current unified)."
+  },
+  "hammersmith_fulham": {
+    "title": "Hammersmith & Fulham Planning Applications",
+    "sourceUrl": "https://property.lbhf.gov.uk/NECSWS/ES/Presentation/Planning/OnlinePlanning/OnlinePlanningSearch",
+    "sourceLabel": "London Borough of Hammersmith & Fulham (NECSWS)",
+    "parquet": "https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/hammersmith_fulham/parsed/unified.parquet",
+    "status": "prod",
+    "qualitySummary": null,
+    "qualityStatus": {
+      "maturity": null,
+      "enrichment": null,
+      "history": "Registered dates in the parquet run from 2017 to 2026.",
+      "limitations": "Months 2024-01 to 2024-07 sit at the 100-row page cap.",
+      "geocoding": {
+        "rows": 6722,
+        "geocoded_rows": 5901,
+        "residual_rows": 821,
+        "residual_with_postcode": 447,
+        "coverage_pct": 87.8,
+        "structural_ceiling": false,
+        "note": "447 ungeocoded rows still have postcode and may be recoverable."
+      }
+    },
+    "completionState": "no_unified",
+    "completionMessage": "Base unified parquet is missing."
+  },
+  "haringey": {
+    "title": "Haringey Planning Applications",
+    "sourceUrl": "https://publicregister.haringey.gov.uk/pr/s/",
+    "sourceLabel": "London Borough of Haringey (Arcus)",
+    "parquet": "https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/haringey/parsed/unified.parquet",
+    "status": "dev",
+    "qualitySummary": "Arcus capture is live, but this borough is still marked experimental while coverage and enrich behavior are validated over broader runs.",
+    "qualityStatus": {
+      "maturity": "Experimental Arcus connector with working capture but limited operational confidence so far.",
+      "enrichment": "Enrichment behavior still needs broader validation runs.",
+      "history": "Registered dates in the parquet run from 2024 to 2026.",
+      "limitations": null,
+      "geocoding": {
+        "rows": 10171,
+        "geocoded_rows": 4908,
+        "residual_rows": 5263,
+        "residual_with_postcode": 5012,
+        "coverage_pct": 48.3,
+        "structural_ceiling": false,
+        "note": "5012 ungeocoded rows still have postcode and may be recoverable."
+      }
+    },
+    "completionState": "stale_enriched",
+    "completionMessage": "Enriched 10171 rows (2366 carry-forward rows exceed current unified)."
+  },
+  "havering": {
+    "title": "Havering Planning Applications",
+    "sourceUrl": "https://development.havering.gov.uk/OcellaWeb/planningSearch",
+    "sourceLabel": "London Borough of Havering (Ocella)",
+    "parquet": "https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/havering/parsed/unified.parquet",
+    "status": "prod",
+    "qualitySummary": null,
+    "qualityStatus": {
+      "maturity": null,
+      "enrichment": null,
+      "history": "Registered dates in the parquet run from 1983 to 2026.",
+      "limitations": null,
+      "geocoding": {
+        "rows": 91391,
+        "geocoded_rows": 31047,
+        "residual_rows": 60344,
+        "residual_with_postcode": 10236,
+        "coverage_pct": 34.0,
+        "structural_ceiling": false,
+        "note": "10236 ungeocoded rows still have postcode and may be recoverable."
+      }
+    },
+    "completionState": "stale_enriched",
+    "completionMessage": "Enriched 91391 rows (2046 carry-forward rows exceed current unified)."
+  },
+  "hillingdon": {
+    "title": "Hillingdon Planning Applications",
+    "sourceUrl": "https://planning.hillingdon.gov.uk/OcellaWeb/planningSearch",
+    "sourceLabel": "London Borough of Hillingdon (Ocella)",
+    "parquet": "https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/hillingdon/parsed/unified.parquet",
+    "status": "dev",
+    "qualitySummary": "Capture is stable, but the source detail pages do not expose applicant names, so that gap is source-limited rather than a failed run.",
+    "qualityStatus": {
+      "maturity": "Capture is stable enough to use, but field completeness remains source-limited.",
+      "enrichment": "Applicant names do not exist on the source detail pages, so reruns do not recover them.",
+      "history": "Registered dates in the parquet run from 2020 to 2026.",
+      "limitations": "Ocella detail HTML omits applicant_name for this borough.",
+      "geocoding": {
+        "rows": 26206,
+        "geocoded_rows": 11223,
+        "residual_rows": 14983,
+        "residual_with_postcode": 3283,
+        "coverage_pct": 42.8,
+        "structural_ceiling": false,
+        "note": "3283 ungeocoded rows still have postcode and may be recoverable."
+      }
+    },
+    "completionState": "done",
+    "completionMessage": "Enriched 26206 rows."
+  },
+  "hounslow": {
+    "title": "Hounslow Planning Applications",
+    "sourceUrl": "https://planningandbuilding.hounslow.gov.uk/NECSWS/ES/Presentation/Planning/OnlinePlanning/OnlinePlanningSearch",
+    "sourceLabel": "London Borough of Hounslow (NECSWS)",
+    "parquet": "https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/hounslow/parsed/unified.parquet",
+    "status": "prod",
+    "qualitySummary": "Capture and enrichment are stable; the remaining applicant and ward gaps are mostly source sparsity rather than connector failure.",
+    "qualityStatus": {
+      "maturity": "Production-ready connector with stable capture and enrichment.",
+      "enrichment": "Detail enrichment recovers applicant and ward fields in the normal path.",
+      "history": "Registered dates in the parquet run from 2017 to 2026.",
+      "limitations": "Remaining gaps are mostly source sparsity or placeholder values rather than failed runs.",
+      "geocoding": {
+        "rows": 10938,
+        "geocoded_rows": 6940,
+        "residual_rows": 3998,
+        "residual_with_postcode": 3861,
+        "coverage_pct": 63.4,
+        "structural_ceiling": false,
+        "note": "3861 ungeocoded rows still have postcode and may be recoverable."
+      }
+    },
+    "completionState": "stale_enriched",
+    "completionMessage": "Enriched 10938 rows (9889 carry-forward rows exceed current unified)."
+  },
+  "islington": {
+    "title": "Islington Planning Applications",
+    "sourceUrl": "https://planningapi.agileapplications.co.uk/api",
+    "sourceLabel": "London Borough of Islington (AgileApplications)",
+    "parquet": "https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/islington/parsed/unified.parquet",
+    "status": "prod",
+    "qualitySummary": "Agile capture is stable from January 2024, but some applicant values are source placeholders that normalize to empty.",
+    "qualityStatus": {
+      "maturity": "Production-ready Agile connector with stable capture and enrichment.",
+      "enrichment": "Applicant coverage is limited partly by placeholder source values rather than missing enrich runs.",
+      "history": "Registered dates in the parquet run from 2024 to 2026.",
+      "limitations": "The feed exposes applicantSurname rather than a full applicant name, and many rows contain placeholder values.",
+      "geocoding": {
+        "rows": 8604,
+        "geocoded_rows": 7372,
+        "residual_rows": 1232,
+        "residual_with_postcode": 277,
+        "coverage_pct": 85.7,
+        "structural_ceiling": false,
+        "note": "277 ungeocoded rows still have postcode and may be recoverable."
+      }
+    },
+    "completionState": "stale_enriched",
+    "completionMessage": "Enriched 8604 rows (1801 carry-forward rows exceed current unified)."
+  },
+  "kingston": {
+    "title": "Kingston Planning Applications",
+    "sourceUrl": "https://publicaccess.kingston.gov.uk/online-applications/",
+    "sourceLabel": "Royal Borough of Kingston upon Thames (planning portal)",
+    "parquet": "https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/kingston/parsed/unified.parquet",
+    "status": "prod",
+    "qualitySummary": null,
+    "qualityStatus": {
+      "maturity": null,
+      "enrichment": null,
+      "history": "Registered dates in the parquet run from 2020 to 2026.",
+      "limitations": null,
+      "geocoding": {
+        "rows": 8014,
+        "geocoded_rows": 6605,
+        "residual_rows": 1409,
+        "residual_with_postcode": 1101,
+        "coverage_pct": 82.4,
+        "structural_ceiling": false,
+        "note": "1101 ungeocoded rows still have postcode and may be recoverable."
+      }
+    },
+    "completionState": "stale_enriched",
+    "completionMessage": "Enriched 8014 rows (4556 carry-forward rows exceed current unified)."
+  },
+  "lambeth": {
+    "title": "Lambeth Planning Applications",
+    "sourceUrl": "https://planning.lambeth.gov.uk/online-applications/",
+    "sourceLabel": "London Borough of Lambeth (planning portal)",
+    "parquet": "https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/lambeth/parsed/unified.parquet",
+    "status": "prod",
+    "qualitySummary": null,
+    "qualityStatus": {
+      "maturity": null,
+      "enrichment": null,
+      "history": "Registered dates in the parquet run from 2019 to 2026.",
+      "limitations": null,
+      "geocoding": {
+        "rows": 26189,
+        "geocoded_rows": 15122,
+        "residual_rows": 11067,
+        "residual_with_postcode": 9331,
+        "coverage_pct": 57.7,
+        "structural_ceiling": false,
+        "note": "9331 ungeocoded rows still have postcode and may be recoverable."
+      }
+    },
+    "completionState": "stale_enriched",
+    "completionMessage": "Enriched 26189 rows (6549 carry-forward rows exceed current unified)."
+  },
+  "leeds": {
+    "title": "Leeds Planning Applications",
+    "sourceUrl": "https://publicaccess.leeds.gov.uk/online-applications/",
+    "sourceLabel": "Leeds City Council (planning portal)",
+    "parquet": "https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/leeds/parsed/unified.parquet",
+    "status": "beta",
+    "qualitySummary": null,
+    "qualityStatus": {
+      "maturity": null,
+      "enrichment": null,
+      "history": "Registered dates in the parquet run from 2024 to 2026.",
+      "limitations": null,
+      "geocoding": {
+        "rows": 21827,
+        "geocoded_rows": 20385,
+        "residual_rows": 1442,
+        "residual_with_postcode": 347,
+        "coverage_pct": 93.4,
+        "structural_ceiling": false,
+        "note": "347 ungeocoded rows still have postcode and may be recoverable."
+      }
+    },
+    "completionState": "field_incomplete",
+    "completionMessage": "Enriched parquet still has 21827 rows with no recorded detail-enrich attempt."
+  },
+  "lewisham": {
+    "title": "Lewisham Planning Applications",
+    "sourceUrl": "https://planning.lewisham.gov.uk/online-applications/",
+    "sourceLabel": "London Borough of Lewisham (planning portal)",
+    "parquet": "https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/lewisham/parsed/unified.parquet",
+    "status": "prod",
+    "qualitySummary": "Idox capture is stable, but some applicant fields are placeholder source values and are intentionally normalized away.",
+    "qualityStatus": {
+      "maturity": "Production-ready Idox connector with stable historical coverage.",
+      "enrichment": "Detail enrichment is working; many missing applicant values are source placeholders rather than missed extraction.",
+      "history": "Registered dates in the parquet run from 2003 to 2026.",
+      "limitations": "Applicant values are sometimes placeholder strings like `-` on the source detail tabs.",
+      "geocoding": {
+        "rows": 8805,
+        "geocoded_rows": 6738,
+        "residual_rows": 2067,
+        "residual_with_postcode": 1759,
+        "coverage_pct": 76.5,
+        "structural_ceiling": false,
+        "note": "1759 ungeocoded rows still have postcode and may be recoverable."
+      }
+    },
+    "completionState": "stale_enriched",
+    "completionMessage": "Enriched 8805 rows (5803 carry-forward rows exceed current unified)."
+  },
+  "merton": {
+    "title": "Merton Planning Applications",
+    "sourceUrl": "https://planning.merton.gov.uk/Northgate/PlanningExplorerAA/GeneralSearch.aspx",
+    "sourceLabel": "London Borough of Merton (Northgate Planning Explorer)",
+    "parquet": "https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/merton/parsed/unified.parquet",
+    "status": "prod",
+    "qualitySummary": null,
+    "qualityStatus": {
+      "maturity": null,
+      "enrichment": null,
+      "history": "Registered dates in the parquet run from 2024 to 2026.",
+      "limitations": null,
+      "geocoding": {
+        "rows": 3928,
+        "geocoded_rows": 3763,
+        "residual_rows": 165,
+        "residual_with_postcode": 1,
+        "coverage_pct": 95.8,
+        "structural_ceiling": false,
+        "note": "1 ungeocoded rows still have postcode and may be recoverable."
+      }
+    },
+    "completionState": "done",
+    "completionMessage": "Enriched 3928 rows."
+  },
+  "newham": {
+    "title": "Newham Planning Applications",
+    "sourceUrl": "https://pa.newham.gov.uk/online-applications/",
+    "sourceLabel": "London Borough of Newham (planning portal)",
+    "parquet": "https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/newham/parsed/unified.parquet",
+    "status": "prod",
+    "qualitySummary": "Idox capture is stable, but some applicant fields are placeholder source values and are intentionally normalized away.",
+    "qualityStatus": {
+      "maturity": "Production-ready Idox connector with stable historical coverage.",
+      "enrichment": "Detail enrichment is working; many missing applicant values are source placeholders rather than missed extraction.",
+      "history": "Registered dates in the parquet run from 2024 to 2026.",
+      "limitations": "Applicant names can be truncated placeholders such as honorific-only values in the source detail tabs.",
+      "geocoding": {
+        "rows": 7313,
+        "geocoded_rows": 5504,
+        "residual_rows": 1809,
+        "residual_with_postcode": 1262,
+        "coverage_pct": 75.3,
+        "structural_ceiling": false,
+        "note": "1262 ungeocoded rows still have postcode and may be recoverable."
+      }
+    },
+    "completionState": "stale_enriched",
+    "completionMessage": "Enriched 7313 rows (4374 carry-forward rows exceed current unified)."
+  },
+  "northumberland": {
+    "title": "Northumberland Planning Applications",
+    "sourceUrl": "https://publicaccess.northumberland.gov.uk/online-applications/",
+    "sourceLabel": "Northumberland County Council (planning portal)",
+    "parquet": "https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/northumberland/parsed/unified.parquet",
+    "status": "beta",
+    "qualitySummary": null,
+    "qualityStatus": {
+      "maturity": null,
+      "enrichment": null,
+      "history": "Registered dates in the parquet run from 2024 to 2026.",
+      "limitations": null,
+      "geocoding": {
+        "rows": 3654,
+        "geocoded_rows": 2789,
+        "residual_rows": 865,
+        "residual_with_postcode": 52,
+        "coverage_pct": 76.3,
+        "structural_ceiling": false,
+        "note": "52 ungeocoded rows still have postcode and may be recoverable."
+      }
+    },
+    "completionState": "no_unified",
+    "completionMessage": "Base unified parquet is missing."
+  },
+  "redbridge": {
+    "title": "Redbridge Planning Applications",
+    "sourceUrl": "https://planningapi.agileapplications.co.uk/api",
+    "sourceLabel": "London Borough of Redbridge (AgileApplications)",
+    "parquet": "https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/redbridge/parsed/unified.parquet",
+    "status": "prod",
+    "qualitySummary": "Agile capture is stable from January 2024, but applicant coverage is limited by sparse source surname fields.",
+    "qualityStatus": {
+      "maturity": "Production-ready Agile connector with stable capture and enrichment.",
+      "enrichment": "Applicant coverage is source-limited because the feed mostly exposes applicantSurname and it is often empty.",
+      "history": "Registered dates in the parquet run from 2024 to 2026.",
+      "limitations": "Low applicant_name fill is driven by empty applicantSurname values in source data.",
+      "geocoding": {
+        "rows": 10949,
+        "geocoded_rows": 8443,
+        "residual_rows": 2506,
+        "residual_with_postcode": 372,
+        "coverage_pct": 77.1,
+        "structural_ceiling": false,
+        "note": "372 ungeocoded rows still have postcode and may be recoverable."
+      }
+    },
+    "completionState": "stale_enriched",
+    "completionMessage": "Enriched 10949 rows (2219 carry-forward rows exceed current unified)."
+  },
+  "richmond": {
+    "title": "Richmond Planning Applications",
+    "sourceUrl": "https://planningapi.agileapplications.co.uk/api",
+    "sourceLabel": "London Borough of Richmond upon Thames (AgileApplications)",
+    "parquet": "https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/richmond/parsed/unified.parquet",
+    "status": "prod",
+    "qualitySummary": "Agile capture is stable and complete from 2024, but applicant coverage is limited by frequently empty source surname fields.",
+    "qualityStatus": {
+      "maturity": "Production-ready Agile connector with stable capture and enrichment.",
+      "enrichment": "Applicant coverage is source-limited because the feed exposes applicantSurname and it is often empty.",
+      "history": "Registered dates in the parquet run from 2024 to 2026.",
+      "limitations": "Many rows have no usable applicant surname in the source payload, so applicant_name remains blank downstream.",
+      "geocoding": {
+        "rows": 12734,
+        "geocoded_rows": 11487,
+        "residual_rows": 1247,
+        "residual_with_postcode": 465,
+        "coverage_pct": 90.2,
+        "structural_ceiling": false,
+        "note": "465 ungeocoded rows still have postcode and may be recoverable."
+      }
+    },
+    "completionState": "stale_enriched",
+    "completionMessage": "Enriched 12734 rows (6107 carry-forward rows exceed current unified)."
+  },
+  "sevenoaks": {
+    "title": "Sevenoaks Planning Applications",
+    "sourceUrl": "https://pa.sevenoaks.gov.uk/online-applications/",
+    "sourceLabel": "Sevenoaks District Council (planning portal)",
+    "parquet": "https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/sevenoaks/parsed/unified.parquet",
+    "status": "beta",
+    "qualitySummary": null,
+    "qualityStatus": {
+      "maturity": null,
+      "enrichment": null,
+      "history": "Registered dates in the parquet run from 2025 to 2026.",
+      "limitations": null,
+      "geocoding": {
+        "rows": 1121,
+        "geocoded_rows": 1058,
+        "residual_rows": 63,
+        "residual_with_postcode": 7,
+        "coverage_pct": 94.4,
+        "structural_ceiling": false,
+        "note": "7 ungeocoded rows still have postcode and may be recoverable."
+      }
+    },
+    "completionState": "no_unified",
+    "completionMessage": "Base unified parquet is missing."
+  },
+  "sheffield": {
+    "title": "Sheffield Planning Applications",
+    "sourceUrl": "https://planningapps.sheffield.gov.uk/online-applications/",
+    "sourceLabel": "Sheffield City Council (planning portal)",
+    "parquet": "https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/sheffield/parsed/unified.parquet",
+    "status": "beta",
+    "qualitySummary": null,
+    "qualityStatus": {
+      "maturity": null,
+      "enrichment": null,
+      "history": "Registered dates in the parquet run from 2023 to 2026.",
+      "limitations": null,
+      "geocoding": {
+        "rows": 9513,
+        "geocoded_rows": 9292,
+        "residual_rows": 221,
+        "residual_with_postcode": 199,
+        "coverage_pct": 97.7,
+        "structural_ceiling": false,
+        "note": "199 ungeocoded rows still have postcode and may be recoverable."
+      }
+    },
+    "completionState": "field_incomplete",
+    "completionMessage": "Enriched parquet still has 9513 rows with no recorded detail-enrich attempt."
+  },
+  "shropshire": {
+    "title": "Shropshire Planning Applications",
+    "sourceUrl": "https://pa.shropshire.gov.uk/online-applications/",
+    "sourceLabel": "Shropshire Council (planning portal)",
+    "parquet": "https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/shropshire/parsed/unified.parquet",
+    "status": "beta",
+    "qualitySummary": null,
+    "qualityStatus": {
+      "maturity": null,
+      "enrichment": null,
+      "history": "Registered dates in the parquet run from 2024 to 2026.",
+      "limitations": null,
+      "geocoding": {
+        "rows": 13853,
+        "geocoded_rows": 11047,
+        "residual_rows": 2806,
+        "residual_with_postcode": 93,
+        "coverage_pct": 79.7,
+        "structural_ceiling": false,
+        "note": "93 ungeocoded rows still have postcode and may be recoverable."
+      }
+    },
+    "completionState": "no_unified",
+    "completionMessage": "Base unified parquet is missing."
+  },
+  "southwark": {
+    "title": "Southwark Planning Applications",
+    "sourceUrl": "https://planning.southwark.gov.uk/online-applications/",
+    "sourceLabel": "London Borough of Southwark (planning portal)",
+    "parquet": "https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/southwark/parsed/unified.parquet",
+    "status": "prod",
+    "qualitySummary": "Idox capture is stable, but some applicant fields are placeholder source values and are intentionally normalized away.",
+    "qualityStatus": {
+      "maturity": "Production-ready Idox connector with stable historical coverage.",
+      "enrichment": "Detail enrichment is working; many missing applicant values are source placeholders rather than missed extraction.",
+      "history": "Registered dates in the parquet run from 2022 to 2026.",
+      "limitations": "Applicant values are sometimes placeholder strings like `.` on the source detail tabs.",
+      "geocoding": {
+        "rows": 10843,
+        "geocoded_rows": 7521,
+        "residual_rows": 3322,
+        "residual_with_postcode": 2040,
+        "coverage_pct": 69.4,
+        "structural_ceiling": false,
+        "note": "2040 ungeocoded rows still have postcode and may be recoverable."
+      }
+    },
+    "completionState": "stale_enriched",
+    "completionMessage": "Enriched 10843 rows (7546 carry-forward rows exceed current unified)."
+  },
+  "sutton": {
+    "title": "Sutton Planning Applications",
+    "sourceUrl": "https://planningregister.sutton.gov.uk/online-applications/",
+    "sourceLabel": "London Borough of Sutton (planning portal)",
+    "parquet": "https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/sutton/parsed/unified.parquet",
+    "status": "prod",
+    "qualitySummary": "Idox capture is stable, but some applicant fields are placeholder source values and are intentionally normalized away.",
+    "qualityStatus": {
+      "maturity": "Production-ready Idox connector with stable historical coverage.",
+      "enrichment": "Detail enrichment is working; many missing applicant values are source placeholders rather than missed extraction.",
+      "history": "Registered dates in the parquet run from 2023 to 2026.",
+      "limitations": "Applicant values are sometimes placeholder strings like `.` on the source detail tabs.",
+      "geocoding": {
+        "rows": 5597,
+        "geocoded_rows": 4744,
+        "residual_rows": 853,
+        "residual_with_postcode": 716,
+        "coverage_pct": 84.8,
+        "structural_ceiling": false,
+        "note": "716 ungeocoded rows still have postcode and may be recoverable."
+      }
+    },
+    "completionState": "stale_enriched",
+    "completionMessage": "Enriched 5597 rows (2626 carry-forward rows exceed current unified)."
+  },
+  "tower_hamlets": {
+    "title": "Tower Hamlets Planning Applications",
+    "sourceUrl": "https://development.towerhamlets.gov.uk/online-applications/",
+    "sourceLabel": "London Borough of Tower Hamlets (planning portal)",
+    "parquet": "https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/tower_hamlets/parsed/unified.parquet",
+    "status": "prod",
+    "qualitySummary": null,
+    "qualityStatus": {
+      "maturity": null,
+      "enrichment": null,
+      "history": "Registered dates in the parquet run from 2020 to 2026.",
+      "limitations": null,
+      "geocoding": {
+        "rows": 15667,
+        "geocoded_rows": 8824,
+        "residual_rows": 6843,
+        "residual_with_postcode": 3654,
+        "coverage_pct": 56.3,
+        "structural_ceiling": false,
+        "note": "3654 ungeocoded rows still have postcode and may be recoverable."
+      }
+    },
+    "completionState": "stale_enriched",
+    "completionMessage": "Enriched 15667 rows (2489 carry-forward rows exceed current unified)."
+  },
+  "wandsworth": {
+    "title": "Wandsworth Planning Applications",
+    "sourceUrl": "https://planning.wandsworth.gov.uk/wandsworth",
+    "sourceLabel": "London Borough of Wandsworth (AgileApplications)",
+    "parquet": "https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/wandsworth/parsed/unified.parquet",
+    "status": "prod",
+    "qualitySummary": null,
+    "qualityStatus": {
+      "maturity": null,
+      "enrichment": null,
+      "history": "Registered dates in the parquet run from 2024 to 2026.",
+      "limitations": null,
+      "geocoding": {
+        "rows": 13048,
+        "geocoded_rows": 12012,
+        "residual_rows": 1036,
+        "residual_with_postcode": 614,
+        "coverage_pct": 92.1,
+        "structural_ceiling": false,
+        "note": "614 ungeocoded rows still have postcode and may be recoverable."
+      }
+    },
+    "completionState": "no_unified",
+    "completionMessage": "Base unified parquet is missing."
+  },
+  "westminster": {
+    "title": "Westminster Planning Applications",
+    "sourceUrl": "https://idoxpa.westminster.gov.uk/online-applications/",
+    "sourceLabel": "City of Westminster (planning portal)",
+    "parquet": "https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/westminster/parsed/unified.parquet",
+    "status": "prod",
+    "qualitySummary": "Idox capture is stable, but some applicant fields are placeholder source values and are intentionally normalized away.",
+    "qualityStatus": {
+      "maturity": "Production-ready Idox connector with stable historical coverage.",
+      "enrichment": "Detail enrichment is working; many missing applicant values are source placeholders rather than missed extraction.",
+      "history": "Registered dates in the parquet run from 2015 to 2026.",
+      "limitations": "Applicant names are often placeholder values such as `_` in cached detail tabs rather than true parser misses.",
+      "geocoding": {
+        "rows": 25871,
+        "geocoded_rows": 12881,
+        "residual_rows": 12990,
+        "residual_with_postcode": 11900,
+        "coverage_pct": 49.8,
+        "structural_ceiling": false,
+        "note": "11900 ungeocoded rows still have postcode and may be recoverable."
+      }
+    },
+    "completionState": "stale_enriched",
+    "completionMessage": "Enriched 25871 rows (23341 carry-forward rows exceed current unified)."
+  },
+  "windsor_maidenhead": {
+    "title": "Windsor and Maidenhead Planning Applications",
+    "sourceUrl": "https://publicaccess.rbwm.gov.uk/online-applications/",
+    "sourceLabel": "Royal Borough of Windsor and Maidenhead (planning portal)",
+    "parquet": "https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/windsor_maidenhead/parsed/unified.parquet",
+    "status": "beta",
+    "qualitySummary": null,
+    "qualityStatus": {
+      "maturity": null,
+      "enrichment": null,
+      "history": "Registered dates in the parquet run from 2024 to 2026.",
+      "limitations": null,
+      "geocoding": {
+        "rows": 9420,
+        "geocoded_rows": 7910,
+        "residual_rows": 1510,
+        "residual_with_postcode": 97,
+        "coverage_pct": 84.0,
+        "structural_ceiling": false,
+        "note": "97 ungeocoded rows still have postcode and may be recoverable."
+      }
+    },
+    "completionState": "no_unified",
+    "completionMessage": "Base unified parquet is missing."
+  },
+  "york": {
+    "title": "York Planning Applications",
+    "sourceUrl": "https://planningaccess.york.gov.uk/online-applications/",
+    "sourceLabel": "City of York Council (planning portal)",
+    "parquet": "https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/york/parsed/unified.parquet",
+    "status": "beta",
+    "qualitySummary": null,
+    "qualityStatus": {
+      "maturity": null,
+      "enrichment": null,
+      "history": "Registered dates in the parquet run from 2024 to 2026.",
+      "limitations": null,
+      "geocoding": {
+        "rows": 7432,
+        "geocoded_rows": 6013,
+        "residual_rows": 1419,
+        "residual_with_postcode": 40,
+        "coverage_pct": 80.9,
+        "structural_ceiling": false,
+        "note": "40 ungeocoded rows still have postcode and may be recoverable."
+      }
+    },
+    "completionState": "field_incomplete",
+    "completionMessage": "Enriched parquet still has 7427 rows with no recorded detail-enrich attempt."
+  }
+}

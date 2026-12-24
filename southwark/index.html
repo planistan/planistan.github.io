@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Southwark Planning Applications — Planistan</title>
+    <meta name="description" content="Explore and query Southwark Planning Applications (London Borough of Southwark (planning portal)). Open static Parquet dataset and interactive dashboard on Planistan." />
+    <link rel="canonical" href="https://planistan.github.io/southwark" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Southwark Planning Applications — Planistan" />
+    <meta property="og:description" content="Explore and query Southwark Planning Applications (London Borough of Southwark (planning portal)). Open static Parquet dataset and interactive dashboard on Planistan." />
+    <meta property="og:url" content="https://planistan.github.io/southwark" />
+    <link rel="alternate" type="text/plain" href="/llms.txt" title="Dataset guide" />
+    <link rel="alternate" type="application/json" href="/datasets.json" title="Dataset manifest" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Southwark Planning Applications","description":"Explore and query Southwark Planning Applications (London Borough of Southwark (planning portal)). Open static Parquet dataset and interactive dashboard on Planistan.","url":"https://planistan.github.io/southwark","isAccessibleForFree":true,"creator":{"@type":"Organization","name":"London Borough of Southwark (planning portal)"},"spatialCoverage":{"@type":"Place","name":"southwark, UK"},"distribution":[{"@type":"DataDownload","encodingFormat":"application/vnd.apache.parquet","contentUrl":"https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/southwark/parsed/unified.parquet"}]}</script>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@mdi/font@7.4.47/css/materialdesignicons.min.css"
+    />
+    <style>
+      .dataset-footer {
+        max-width: 72rem;
+        margin: 0 auto;
+        padding: 1rem 1rem 5rem;
+      }
+      .dataset-footer pre {
+        white-space: pre-wrap;
+        overflow-wrap: anywhere;
+      }
+    </style>
+    <script type="module" crossorigin src="/assets/index-D9mqnUTD.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-QL21WmyN.css">
+  </head>
+  <body>
+    <div id="app"></div>
+    <footer class="dataset-footer">
+      <p>UK planning applications are available as static Parquet files you can query with DuckDB.</p>
+      <p><a href="/llms.txt">Dataset guide (llms.txt)</a> · <a href="/datasets.json">Dataset manifest (datasets.json)</a></p>
+      <pre><code>SELECT source_borough, reference, registered, status, proposal
+FROM read_parquet('https://pub-da8c4103199e4a7696e80e5273045680.r2.dev/boroughs/brent/parsed/unified.parquet')
+LIMIT 20;</code></pre>
+    </footer>
+  </body>
+</html>

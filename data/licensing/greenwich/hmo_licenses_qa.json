@@ -1,0 +1,23 @@
+{
+  "extracted_at": "2026-12-24T11:44:23.533228+00:00",
+  "extract_method": "pdfplumber table geometry (find_tables + per-layout column x-bounds)",
+  "source_pdf": "/home/cottrell/dev/planistan/data/raw/licensing/greenwich/observations/43fa0935d00241c4ef5cb49edf693aba50d2bc777dc248f2a1b66059e98fc7c7.pdf",
+  "total_rows": 5159,
+  "unique_licence_ref": 5159,
+  "counts_by_licence_type": {
+    "Selective licence": 3563,
+    "Mandatory HMO": 878,
+    "Additional HMO": 718
+  },
+  "pct_max_occupants_zero_overall": 0.089,
+  "pct_max_occupants_zero_by_type": {
+    "Additional HMO": 0.2437,
+    "Mandatory HMO": 0.2232,
+    "Selective licence": 0.0247
+  },
+  "self_agent_duplicate_count": 0,
+  "short_or_empty_holder_count": 0,
+  "missing_postcode_count": 0,
+  "duplicate_licence_ref_count": 0,
+  "outlier_sample": []
+}
